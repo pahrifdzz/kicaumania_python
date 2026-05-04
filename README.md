@@ -44,8 +44,20 @@ Untuk menghindari error, sangat disarankan menggunakan versi MediaPipe yang pali
 pip install opencv-python numpy mediapipe==0.10.9 protobuf==3.20.3
 ```
 
-# 🎮 Cara Menjalankan Program
+## 🎮 Cara Menjalankan Program
 Setelah semua persiapan selesai, jalankan file utamanya dengan perintah:
 ```bash
 python main.py
 ```
+Cara Penggunaan:
+- Berdirilah di depan kamera sampai garis deteksi tangan dan wajah muncul.
+- Sentuh hidung Anda menggunakan jari (pastikan jari telunjuk terlihat oleh kamera).
+- Voila! Kucing Kicaw Mania akan muncul!
+- Tekan tombol Q pada keyboard untuk menutup program.
+
+## 🛠️ Troubleshooting (Solusi Masalah)
+**Kamera tidak menyala / layarnya hitam biru (Logo OBS):**
+- Buka file main.py, cari baris cap = cv2.VideoCapture(1), lalu ubah angka 1 menjadi 0 atau 2 untuk menyesuaikan dengan index webcam bawaan laptop/komputer Anda.
+**Video Kucing tidak muncul atau error:**
+- Pastikan file kucing.mp4 berada di folder yang sama (sejajar) dengan file main.py.
+
